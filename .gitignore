@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Model files (too large for GitHub)
+*.h5
+*.hdf5
+*.pkl
+
+# Dataset (too large)
+fer2013/
+
+# Environment
+.env
+*.log
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Training outputs
+*.npy
+*.png
+training_history*/
+
+# IDE
+.vscode/
+.idea/
+
+# Ignore heavy dependencies
+venv/
+node_modules/
+emotion-model-training/venv/
+__pycache__/
+
+# Ignore heavy datasets
+emotion-model-training/fer2013/
+
+# Ignore heavy model files (optional, if your model is >100MB)
+*.h5
+*.h5.pb
+
+# Ignore secrets
+.env
